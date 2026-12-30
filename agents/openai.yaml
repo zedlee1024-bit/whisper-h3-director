@@ -1,0 +1,4 @@
+interface:
+  display_name: "Whisper H3 分镜导演"
+  short_description: "为短剧创作分镜、设计表演和声音，离线校验 H3 镜头与画布导入稿"
+  default_prompt: "请使用 $whisper-h3-director 设计一组连续镜头，先给离线分镜、参考图绑定方案和校验结果。"
